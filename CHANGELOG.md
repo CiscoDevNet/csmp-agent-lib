@@ -6,9 +6,12 @@ This history was reconstructed from the repository's Git tags and commit history
 
 The annotated tags from `v0.1.0` through `v1.0.0` have tagger metadata dated 2025-07-10, so those tag-creation dates are not used as release dates. Release dates below refer to the tagged commit's Git author date (`%aI`); the dated entries use the same convention.
 
-## Latest
+## [2.1.0] - 2026-12-14
+- Add TI platform integration, fixes, cleanup
 
-Changes on `main` after [`v1.1.0`](https://github.com/CiscoDevNet/csmp-agent-lib/releases/tag/v1.1.0).
+## [2.0.0] - 2026-08-24
+
+Changes on `main` after [`v2.0.0`](https://github.com/CiscoDevNet/csmp-agent-lib/releases/tag/v2.0.0).
 
 - **2026-08-24** — Expanded and reorganized the README with OpenCSMP branding, architecture, build, integration, security, testing, and Wireshark guidance; added branding assets and CSMP packet captures ([`6dbd890`](https://github.com/CiscoDevNet/csmp-agent-lib/commit/6dbd890)).
 
@@ -107,15 +110,13 @@ Tag target: [`f1697dc`](https://github.com/CiscoDevNet/csmp-agent-lib/commit/f16
 - The `v1.1.0` tag includes the Wireshark dissector milestone named `v2.0.0` in its commit message; the repository release remains `v1.1.0`.
 - The legacy changelog calls the 2021-12-09 source snapshot `csmp-agent-lib-1.0.0`. The repository's current Git tag for the initial release line is `v0.1.0`, targeting [`f1697dc`](https://github.com/CiscoDevNet/csmp-agent-lib/commit/f1697dc). Both records are preserved rather than silently merging the two dates or version names.
 
-[Unreleased]: https://github.com/CiscoDevNet/csmp-agent-lib/compare/v1.1.0...main
-[1.1.0]: https://github.com/CiscoDevNet/csmp-agent-lib/releases/tag/v1.1.0
 [1.0.0]: https://github.com/CiscoDevNet/csmp-agent-lib/releases/tag/v1.0.0
-[0.9.0]: https://github.com/CiscoDevNet/csmp-agent-lib/releases/tag/v0.9.0
-[0.8.0]: https://github.com/CiscoDevNet/csmp-agent-lib/releases/tag/v0.8.0
-[0.7.0]: https://github.com/CiscoDevNet/csmp-agent-lib/releases/tag/v0.7.0
-[0.6.0]: https://github.com/CiscoDevNet/csmp-agent-lib/releases/tag/v0.6.0
-[0.5.0]: https://github.com/CiscoDevNet/csmp-agent-lib/releases/tag/v0.5.0
-[0.4.0]: https://github.com/CiscoDevNet/csmp-agent-lib/releases/tag/v0.4.0
-[0.3.0]: https://github.com/CiscoDevNet/csmp-agent-lib/releases/tag/v0.3.0
-[0.2.0]: https://github.com/CiscoDevNet/csmp-agent-lib/releases/tag/v0.2.0
-[0.1.0]: https://github.com/CiscoDevNet/csmp-agent-lib/releases/tag/v0.1.0
+[0.9.0]: OSAL APIs for Fw read/write and System reboot TLV32 support for Linux
+[0.8.0]: Cisco FND header support for TPD images, TPD Firmware format Spec
+[0.7.0]: Fimrware upgrade(ucast) and Vendor TLV127 support on Linux + FND5.0
+[0.6.0]: OSAL with Silabs EFR32(Wi-SUN) support initial commit
+[0.5.0]: OSAL with FreeRTOS support, code cleanup
+[0.4.0]: OSAL initial commit with Linux support
+[0.3.0]: Support for Signature and CGMS TLVs, code cleanup
+[0.2.0]: Minor fixes, code cleanup, initial Developer Guide
+[0.1.0]: Initial commit (Linux)
