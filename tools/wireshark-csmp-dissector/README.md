@@ -817,7 +817,7 @@ to older or compatibility traffic.
 
 ## Version history
 
-Latest dissector version: [**2.0.0**](https://github.com/CiscoDevNet/csmp-agent-lib/releases/tag/v1.1.0)
+Latest dissector version: [**2.0.0**](https://github.com/CiscoDevNet/csmp-agent-lib/releases/tag/v2.0.0)
 
 See [CHANGELOG.md](CHANGELOG.md) for detailed release notes.
 

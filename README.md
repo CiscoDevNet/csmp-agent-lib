@@ -203,7 +203,7 @@ The repository includes:
 - [Wireshark CSMP Dissector](tools/wireshark-csmp-dissector/README.md) and protobuf schema under `tools/wireshark-csmp-dissector/`
 - Dissector install and usage instructions in [Wireshark CSMP dissector README](tools/wireshark-csmp-dissector/README.md) ([.pdf](tools/wireshark-csmp-dissector/docs/coap-csmp-wireshark-dissector-readme.pdf))
 - Sample captures under `tools/wireshark-csmp-dissector/pcap`
-- Download latest release of [Wireshark CSMP Dissector v2.0](https://github.com/CiscoDevNet/csmp-agent-lib/releases/tag/v1.1.0)
+- Download latest release of [Wireshark CSMP Dissector v2.0](https://github.com/CiscoDevNet/csmp-agent-lib/releases/tag/v2.0.0)
 
 ## Firmware integration
 
