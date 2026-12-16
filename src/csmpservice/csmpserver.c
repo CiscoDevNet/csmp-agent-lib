@@ -341,8 +341,8 @@ bool getArgTlvList(char *key, const coap_uri_seg_t *list, uint32_t list_cnt, tlv
         rv = csmptlv_str2id(tmp,&vals[j]);
         if (rv == 0)
           break;
-        while ((*tmp) && (*tmp != ' ')) tmp++;
-        while ((*tmp) && (*tmp == ' ')) tmp++;
+        while ((*tmp) && (*tmp != ' ') && (*tmp != '+')) tmp++;
+        while ((*tmp) && ((*tmp == ' ') || (*tmp == '+'))) tmp++;
       }
       *vals_cnt = j;
       return true;
